@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Getaway Hop</title>
+  <meta name="description" content="Getaway Hop - a retro lane-crossing arcade game. Hop past the police cruisers, ride the canal, and stash the Golden Donut in your safe houses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" aria-label="Getaway Hop game"></canvas>
+    <div id="touch">
+      <div class="dpad">
+        <button data-k="up" class="up">&#9650;</button>
+        <button data-k="left" class="left">&#9664;</button>
+        <button data-k="right" class="right">&#9654;</button>
+        <button data-k="down" class="down">&#9660;</button>
+      </div>
+      <div class="actions">
+        <button data-k="start" class="go">GO</button>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
